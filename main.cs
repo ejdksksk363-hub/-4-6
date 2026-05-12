@@ -1,12 +1,13 @@
-namespace GIt
+using System;
+namespace Git
 {
     class Git
     {
-        static.void Main(string[] args)
-            
-        
-            {
-            System.Console.WriteLine("Htllo Git!");
-            }
-}
+        static void main(string[] args)
+        {
+            system.Console.WriteLine("Enter your name:");
+            string name = Console.Readline();
+            System.Console.Writeline($"Hello {name}!"):
+        }
+    }
 }
