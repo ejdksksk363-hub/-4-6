@@ -7,6 +7,7 @@ namespace Git
         {
             system.Console.WriteLine("Enter your name:");
             string name = Console.Readline();
+            System.Console.Writeline(name.Length);//debug line
             System.Console.Writeline($"Hello {name}!"):
         }
     }
